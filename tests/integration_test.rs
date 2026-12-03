@@ -1,4 +1,4 @@
-// Integration test for SigmaOS-sigmaos-theme
+// Integration test for SigmaOS-theme
 // Verifies the crate builds and links as a dependency.
 #![allow(unused_imports)]
 

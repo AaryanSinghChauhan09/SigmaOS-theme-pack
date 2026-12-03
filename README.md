@@ -1,4 +1,4 @@
-# SigmaOS-omarchy-theme
+# SigmaOS-theme-pack
 
 Theme for SigmaOS SigmaOS-native component
 

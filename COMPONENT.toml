@@ -1,5 +1,5 @@
 [component]
-name = "SigmaOS-sigmaos-theme"
+name = "SigmaOS-theme"
 tier = 2
 stability = "beta"
 language = "rust"
