@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-//! SigmaOS-omarchy-theme — Wallust-style dynamic theme engine.
+//! SigmaOS-sigmaos-theme — Wallust-style dynamic theme engine.
 //!
 //! Color model, built-in presets (Catppuccin/Tokyo Night/Nord/…), palette
 //! application that renders CSS variables + hyprland colors, and theme
@@ -131,7 +131,7 @@ impl fmt::Display for ThemeError {
 }
 impl std::error::Error for ThemeError {}
 
-/// Built-in presets (Omarchy/Wallust defaults).
+/// Built-in presets (SigmaOS/Wallust defaults).
 pub fn presets() -> Vec<Theme> {
     vec![
         Theme {
@@ -192,12 +192,12 @@ pub fn presets() -> Vec<Theme> {
     ]
 }
 
-pub struct OmarchyTheme {
+pub struct SigmaOSTheme {
     themes: BTreeMap<String, Theme>,
     current: Option<String>,
 }
 
-impl OmarchyTheme {
+impl SigmaOSTheme {
     pub fn new() -> Self {
         let mut themes = BTreeMap::new();
         for t in presets() { themes.insert(t.name.clone(), t); }
@@ -270,7 +270,7 @@ impl OmarchyTheme {
     }
 }
 
-impl Default for OmarchyTheme {
+impl Default for SigmaOSTheme {
     fn default() -> Self { Self::new() }
 }
 
@@ -303,7 +303,7 @@ mod tests {
 
     #[test]
     fn registry_apply_cycle() {
-        let mut m = OmarchyTheme::new();
+        let mut m = SigmaOSTheme::new();
         assert!(m.apply("catppuccin-mocha").is_ok());
         assert_eq!(m.current().unwrap().name, "catppuccin-mocha");
         assert!(m.status_line().contains("catppuccin-mocha"));
@@ -314,7 +314,7 @@ mod tests {
 
     #[test]
     fn css_and_hyprland_render() {
-        let m = OmarchyTheme::new();
+        let m = SigmaOSTheme::new();
         let t = m.get("nord").unwrap();
         let css = t.css_vars();
         assert!(css.contains("--background: #2e3440;"));
@@ -325,7 +325,7 @@ mod tests {
 
     #[test]
     fn register_validation() {
-        let mut m = OmarchyTheme::new();
+        let mut m = SigmaOSTheme::new();
         assert!(m.register(Theme { name: " ".into(), variant: Variant::Dark, palette: BTreeMap::new() }).is_err());
         // duplicate of built-in
         let dup = presets()[0].clone();
@@ -337,7 +337,7 @@ mod tests {
 
     #[test]
     fn custom_theme_register() {
-        let mut m = OmarchyTheme::new();
+        let mut m = SigmaOSTheme::new();
         let mut pal = BTreeMap::new();
         for k in PALETTE_KEYS { pal.insert(k.to_string(), Color::rgb(10,20,30)); }
         let t = Theme { name: "custom".into(), variant: Variant::Dark, palette: pal };

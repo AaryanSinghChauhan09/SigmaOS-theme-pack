@@ -1,27 +1,27 @@
-//! SigmaOS-omarchy-theme — Wallust-style theme CLI.
+//! SigmaOS-sigmaos-theme — Wallust-style theme CLI.
 //!
 //! Usage:
-//!   omarchy-theme list
-//!   omarchy-theme current
-//!   omarchy-theme apply <name>
-//!   omarchy-theme cycle
-//!   omarchy-theme css <name>      (print CSS vars)
-//!   omarchy-theme hyprland <name> (print hyprland col.* lines)
-//!   omarchy-theme colors <name>   (print 16 ANSI color indices)
+//!   sigmaos-theme list
+//!   sigmaos-theme current
+//!   sigmaos-theme apply <name>
+//!   sigmaos-theme cycle
+//!   sigmaos-theme css <name>      (print CSS vars)
+//!   sigmaos-theme hyprland <name> (print hyprland col.* lines)
+//!   sigmaos-theme colors <name>   (print 16 ANSI color indices)
 
-use omarchy_theme::{OmarchyTheme, ThemeError};
+use sigmaos_theme::{SigmaOSTheme, ThemeError};
 use std::process::exit;
 
 fn usage() -> ! {
-    eprintln!("usage: omarchy-theme <list|current|apply|cycle|css|hyprland|colors> [name]");
+    eprintln!("usage: sigmaos-theme <list|current|apply|cycle|css|hyprland|colors> [name]");
     exit(2);
 }
 
 fn main() {
     let args: Vec<String> = std::env::args().skip(1).collect();
     if args.is_empty() { usage(); }
-    let state = OmarchyTheme::state_path();
-    let mut themes = OmarchyTheme::new();
+    let state = SigmaOSTheme::state_path();
+    let mut themes = SigmaOSTheme::new();
     themes.load_state(&state);
     let cmd = args[0].as_str();
     let name = args.get(1).map(|s| s.as_str());
@@ -76,9 +76,9 @@ fn main() {
         Ok(()) => {
             // persist current theme after mutating commands
             if matches!(cmd, "apply" | "cycle") {
-                if let Err(e) = themes.save_state(&state) { eprintln!("omarchy-theme: warn: save state: {e}"); }
+                if let Err(e) = themes.save_state(&state) { eprintln!("sigmaos-theme: warn: save state: {e}"); }
             }
         }
-        Err(e) => { eprintln!("omarchy-theme: {e}"); exit(1); }
+        Err(e) => { eprintln!("sigmaos-theme: {e}"); exit(1); }
     }
 }
