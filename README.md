@@ -1,6 +1,6 @@
 # SigmaOS-omarchy-theme
 
-Theme for SigmaOS inspired by Omarchy Linux
+Theme for SigmaOS SigmaOS-native component
 
 - **Category:** Desktop/UI
 - **Engine:** theme_manager
