@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-theme — Wallust-style theme CLI.
 //!
 //! Usage:
