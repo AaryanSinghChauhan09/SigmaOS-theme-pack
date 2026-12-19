@@ -1,6 +1,6 @@
 ---
 name: sigmaos-theme-pack-maintenance
-description: Maintain SigmaOS-theme-pack (system): Theme manager
+description: "Maintain SigmaOS-theme-pack (system): Theme manager"
 ---
 
 # SigmaOS-theme-pack Maintenance & Parity Skill
