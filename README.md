@@ -1,6 +1,6 @@
 # SigmaOS-theme-pack
 
-- **Description:** Theme manager
+- **Description:** SigmaOS-theme-pack — Desktop/UI component for SigmaOS.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~639 non-empty LOC
 - **Tests:** `tests/` present
