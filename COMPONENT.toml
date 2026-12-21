@@ -3,7 +3,7 @@ name = "SigmaOS-theme-pack"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS-theme-pack — Desktop/UI component for SigmaOS."
+description = "Wallust-style dynamic theme engine"
 upstream = []
 
 [contract]
