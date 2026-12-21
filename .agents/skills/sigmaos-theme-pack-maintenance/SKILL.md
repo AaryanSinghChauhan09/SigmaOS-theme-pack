@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-theme-pack` code, tests, manifests, o
 | **Category** | Utilities |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 2 |
 | **Provides** | "component" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Implemented
+- **Test Evidence:** cargo test --offline: 7 lib + 1 integration pass; Wallust-style engine (5 presets, palette->CSS/hyprland/ANSI16, cycle) with persistent current-theme state (~/.config/sigmaos/theme) + working CLI
+- **Next Milestone:** Wallust wallpaper-sampling backend + live config apply
+- **CI Workflows:** ci.yml, component-ci.yml, test.yml
+- **Git State:** `main` @ 1211100; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
