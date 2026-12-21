@@ -4,7 +4,7 @@ Theme manager
 
 ## Overview
 
-`SigmaOS-theme-pack` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-theme-pack` — Wallust-style dynamic theme engine. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
