@@ -7,7 +7,7 @@ description = "Wallust-style dynamic theme engine"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-theme-pack"]
 depends_on = []
 
 [maturity]
