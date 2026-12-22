@@ -4,7 +4,7 @@ Theme manager
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-theme-pack`
 - **Maturity:** Implemented
 - **Language:** rust
 
