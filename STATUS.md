@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Theme manager
+- **Description:** Wallust-style dynamic theme engine
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-theme-pack` · Version `0.1.0` · Kind `-theme-pack` · Category `sigmaos`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

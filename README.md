@@ -1,6 +1,6 @@
 # SigmaOS-theme-pack
 
-- **Description:** SigmaOS-theme-pack — Desktop/UI component for SigmaOS.
+- **Description:** Wallust-style dynamic theme engine
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~639 non-empty LOC
 - **Tests:** `tests/` present
